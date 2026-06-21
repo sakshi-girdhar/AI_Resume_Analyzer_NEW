@@ -1,0 +1,3 @@
+Job Role: Python Developer Intern
+Required Skills: Python, Flask, Django, AWS, Docker, Git, SQL
+Responsibility: Build scalable web applications and manage cloud deployments.
